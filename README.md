@@ -1,0 +1,31 @@
+[English](README.md) | [日本語](README.ja.md)
+
+# mono3DS RGDS
+
+Unofficial custom firmware for the original RG DS. It uses a lightweight build of Azahar to see how well 3DS games run on the RG DS's two 640×480 screens. This is a hobby experiment with little practical use.
+
+## Features
+
+- Bootable SD card image for the original RG DS (planned).
+- Dual-screen 3DS output through Azahar.
+- In-game menu, screenshots, brightness adjustment, and fast-forward.
+
+Supported game formats are limited to those supported by Azahar.
+
+## Installation
+
+1. Download `mono3ds-rgds.img.zip` from [Releases](../../releases) once it is available.
+2. Use an image-writing tool such as Rufus or balenaEtcher to write `mono3ds-rgds.img.zip` to an SD card. This erases the card's existing contents.
+3. Insert the SD card into the RG DS and power it on.
+
+## Controls
+
+Basic controls follow `monods-rgds`. Press **MENU** to open the in-game menu. Press **MENU** again to open the system menu.
+
+| Feature | Action |
+| :--- | :--- |
+| Save a screenshot | `MENU + A` |
+| Adjust brightness | `MENU + R1 / L1` |
+| Fast-forward | Hold `BACK` |
+
+Dot-by-Dot (pixel-perfect) display is unimplemented. The hotkeys for switching display modes, toggling the screen grid, and swapping screens have been omitted.

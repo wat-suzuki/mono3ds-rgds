@@ -1,0 +1,35 @@
+#!/bin/sh
+# Capture the frequency limits and sensor names alongside a short gameplay trace.
+date -u
+uname -a
+for node in /sys/devices/system/cpu/cpufreq/policy* /sys/class/devfreq/*; do
+	[ -d "$node" ] || continue
+	printf '\n%s\n' "$node"
+	for name in scaling_governor scaling_available_governors scaling_cur_freq scaling_min_freq scaling_max_freq cpuinfo_max_freq governor available_governors cur_freq min_freq max_freq available_frequencies load; do
+		[ -r "$node/$name" ] || continue
+		printf '%s=' "$name"
+		cat "$node/$name"
+	done
+done
+for node in /sys/class/thermal/thermal_zone*; do
+	[ -d "$node" ] || continue
+	printf '\n%s\n' "$node"
+	for name in type temp; do
+		[ -r "$node/$name" ] || continue
+		printf '%s=' "$name"
+		cat "$node/$name"
+	done
+done
+for node in /sys/class/thermal/cooling_device*; do
+	[ -d "$node" ] || continue
+	printf '\n%s\n' "$node"
+	for name in type cur_state max_state; do
+		[ -r "$node/$name" ] || continue
+		printf '%s=' "$name"
+		cat "$node/$name"
+	done
+done
+printf '\nCPU hardware capabilities\n'
+cat /proc/cpuinfo
+printf '\nMemory\n'
+cat /proc/meminfo
