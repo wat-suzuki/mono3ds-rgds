@@ -29,3 +29,10 @@ Basic controls follow `monods-rgds`. Press **MENU** to open the in-game menu. Pr
 | Fast-forward | Hold `BACK` |
 
 Dot-by-Dot (pixel-perfect) display is unimplemented. The hotkeys for switching display modes, toggling the screen grid, and swapping screens have been omitted.
+
+## Credits & Acknowledgments
+
+- **Azahar** (Modified): Used as the core 3DS emulator, with custom modifications and optimizations tailored for the Anbernic RG DS (RK3568 / Mali-G52) dual-screen hardware.
+- **malisx2** (Bundled): Bundled and utilized as the Vulkan user-space driver for Mali-G52.
+- **DedicatedOS** (Distant Ancestor / Architectural Inspiration): Inspired the core concept of a single-purpose, launcher-less dedicated OS architecture. While the current OS implementation has been rebuilt from scratch for the RG DS, it owes its foundational design philosophy to DedicatedOS.
+
