@@ -1,0 +1,27 @@
+{
+  "build_tag": "0.6.1",
+  "driver_info_token": "malisx2.0.6.1.",
+  "malisx2_version": "0.6.1",
+  "malisx2_commit": "9fbc7da2900938df9d078f0ed0afa1e58a779c48",
+  "dirty": false,
+  "mesa_version": "27.0.0-devel",
+  "mesa_commit": "b5f8787e44083b4840f605b595e79fcf61077175",
+  "gpu": "mali-kbase",
+  "gpus": "Mali-G31, G51, G52, G76 (v7); Mali-G57, G68, G77, G78, G78AE (v9); Mali-G310, G510, G610, G710 (v10); Mali-G615, G715 (v11); Mali-G620, G720 (v12); kbase kernel driver only",
+  "poly": "enabled",
+  "platforms": "display,headless",
+  "install_dir": "/storage/malisx2/0.6.1",
+  "icd_api_version": "1.3.0",
+  "build_id": "321a58218f110df749385b1dd16f69834e8ae146",
+  "sha256": "61d1255e78f9e1937dec5d68791ae0caa2fee44a3c2dad1fe1018efbb80c6646",
+  "march": "-march=armv8-a -moutline-atomics",
+  "built_utc": "2026-11-23T01:29:42+00:00",
+  "host": {
+    "uname": "Linux 6.8.0-1070-azure aarch64",
+    "os": "Ubuntu 22.04.5 LTS",
+    "cc": "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "meson": "1.10.2",
+    "glibc": "ldd (Ubuntu GLIBC 2.35-0ubuntu3.18) 2.35"
+  }
+}
