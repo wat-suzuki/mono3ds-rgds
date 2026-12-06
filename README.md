@@ -17,6 +17,9 @@ Supported game formats are limited to those supported by Azahar.
 1. Download `mono3ds-rgds.img.zip` from [Releases](../../releases) once it is available.
 2. Use an image-writing tool such as Rufus or balenaEtcher to write `mono3ds-rgds.img.zip` to an SD card. This erases the card's existing contents.
 3. Insert the SD card into the RG DS and power it on.
+4. Once the initial setup finishes, an on-screen message will appear. Press the power button to shut down the device.
+5. Mount the MONODS drive on your PC and place your game images into the games/ folder. Any 3DS game format supported by Azahar can be used.
+6. Insert the SD card back into the RG DS and power it on.
 
 ## Controls
 
