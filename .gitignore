@@ -1,0 +1,8 @@
+.DS_Store
+*.so
+*.elf
+build
+private
+releases
+tmp
+.bootlogo-tools

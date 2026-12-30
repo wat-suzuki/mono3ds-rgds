@@ -12,6 +12,14 @@ Unofficial custom firmware for the original RG DS. It uses a lightweight build o
 
 Supported game formats are limited to those supported by Azahar.
 
+## What guides our tuning
+
+**We want games to run at their intended pace and characters to move naturally as you play.**
+
+Aggressive frame skipping can bring game time up to real time while making a character’s movements jump from one pose to the next. That can make it harder to time an attack. We ruled out frame skipping that made motion look unnatural, along with tweaks that improved only the speed readout.
+
+Demanding scenes can still slow down. We replay the same scenes on RG DS hardware to bring them closer to their intended pace while preserving visual detail and smooth motion.
+
 ## Installation
 
 1. Download `mono3ds-rgds.img.zip` from [Releases](../../releases) once it is available.

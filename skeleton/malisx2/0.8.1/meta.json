@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "malisx2 0.8.1 (62af14b8d4)",
+  "description": "Clean-room Vulkan driver for Arm Mali on kbase (malisx2 0.8.1+62af14b8d4): Mali-G725/G925 (v13), Mali-G720 (v12), Mali-G615/G715 (v11), Mali-G310/G510/G610/G710 (v10), Mali-G57/G68/G77/G78/G78AE (v9) and Mali-G31/G51/G52/G76 (v7).",
+  "author": "malisx2",
+  "packageVersion": "0.8.1+62af14b8d4",
+  "vendor": "malisx2",
+  "driverVersion": "44.1.0",
+  "minApi": 29,
+  "libraryName": "libvulkan_malisx2.so"
+}
